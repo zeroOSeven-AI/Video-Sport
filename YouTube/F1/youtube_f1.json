@@ -1,8 +1,92 @@
 {
     "source": "Formula 1",
     "priority": 3,
-    "updated_at": "2026-11-28T10:31:20.854909+00:00",
+    "updated_at": "2026-11-28T20:11:35.984984+00:00",
     "videos": [
+        {
+            "video_id": "XgIpc_kWIwo",
+            "title": "Qualifying Highlights | 2026 Qatar Grand Prix",
+            "published_at": "2026-11-28T19:52:43Z",
+            "published_ts": 1795895563,
+            "duration_seconds": 498,
+            "thumbnail": "https://i.ytimg.com/vi/XgIpc_kWIwo/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "qualifying"
+            ],
+            "type": "qualifying",
+            "matched_keywords": [
+                "qualifying highlights",
+                "qualifying"
+            ],
+            "link": "https://www.youtube.com/watch?v=XgIpc_kWIwo"
+        },
+        {
+            "video_id": "mb1RWU3tOvU",
+            "title": "FP3 Highlights | 2026 Qatar Grand Prix",
+            "published_at": "2026-11-28T16:56:53Z",
+            "published_ts": 1795885013,
+            "duration_seconds": 270,
+            "thumbnail": "https://i.ytimg.com/vi/mb1RWU3tOvU/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "fp3 highlights",
+                "fp3"
+            ],
+            "link": "https://www.youtube.com/watch?v=mb1RWU3tOvU"
+        },
+        {
+            "video_id": "ZZ4ZgM25j1g",
+            "title": "FP2 Highlights | 2026 Qatar Grand Prix",
+            "published_at": "2026-11-27T20:25:39Z",
+            "published_ts": 1795811139,
+            "duration_seconds": 313,
+            "thumbnail": "https://i.ytimg.com/vi/ZZ4ZgM25j1g/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "fp2 highlights",
+                "fp2"
+            ],
+            "link": "https://www.youtube.com/watch?v=ZZ4ZgM25j1g"
+        },
+        {
+            "video_id": "fHBZtHFSMUA",
+            "title": "FP1 Highlights | 2026 Qatar Grand Prix",
+            "published_at": "2026-11-27T16:32:24Z",
+            "published_ts": 1795797144,
+            "duration_seconds": 263,
+            "thumbnail": "https://i.ytimg.com/vi/fHBZtHFSMUA/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "fp1 highlights",
+                "fp1"
+            ],
+            "link": "https://www.youtube.com/watch?v=fHBZtHFSMUA"
+        },
         {
             "video_id": "llLO5hoShFs",
             "title": "How Max Won An Incredibly Complicated Race & More In Las Vegas | Jolyon Palmer's F1 TV Analysis",
