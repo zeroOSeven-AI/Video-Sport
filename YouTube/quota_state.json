@@ -1,26 +1,32 @@
 {
   "date": "2026-11-29",
-  "total_used": 8,
-  "fallback_used": 0,
+  "total_used": 16,
+  "fallback_used": 2,
   "domain_used": {
-    "Football": 8,
-    "F1": 0,
+    "Football": 14,
+    "F1": 2,
     "MotoGP": 0
   },
   "domain_fallback_used": {
     "Football": 0,
-    "F1": 0,
+    "F1": 2,
     "MotoGP": 0
   },
   "last_query": {
-    "football:Eredivisie:7965833:UCbw_H0qCrwYFKMXrUMxpy0g": "2026-11-29T02:29:37.265921-08:00",
+    "football:Eredivisie:7965833:UCbw_H0qCrwYFKMXrUMxpy0g": "2026-11-29T12:37:54.039591-08:00",
     "football:Süper Lig:7981064:UCPe9vNjHF1kEExT5kHwc7aw": "2026-11-29T02:29:37.794114-08:00",
     "football:Premier League:7970662:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-11-29T02:29:38.211685-08:00",
-    "football:LaLiga:7976519:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-11-29T02:29:38.650582-08:00",
-    "football:Serie A:7963623:UCBJeMCIeLQos7wacox4hmLQ": "2026-11-29T02:29:39.102066-08:00",
-    "football:Bundesliga:7977451:UC6UL29enLNe4mqwTfAyeNuw": "2026-11-29T02:29:39.473536-08:00",
-    "football:Ligue 1:7966138:UCQsH5XtIc9hONE1BQjucM0g": "2026-11-29T02:29:40.587147-08:00",
-    "football:HNL:7962995:UCdZuGHA8fV0oKQRCE4AYV0A": "2026-11-29T02:29:40.985408-08:00"
+    "football:LaLiga:7976519:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-11-29T12:37:50.887697-08:00",
+    "football:Serie A:7963623:UCBJeMCIeLQos7wacox4hmLQ": "2026-11-29T12:37:51.692346-08:00",
+    "football:Bundesliga:7977451:UC6UL29enLNe4mqwTfAyeNuw": "2026-11-29T12:37:49.975439-08:00",
+    "football:Ligue 1:7966138:UCQsH5XtIc9hONE1BQjucM0g": "2026-11-29T12:37:52.325698-08:00",
+    "football:HNL:7962995:UCdZuGHA8fV0oKQRCE4AYV0A": "2026-11-29T02:29:40.985408-08:00",
+    "football:Liga Portugal:7977705:UCnr9M2KCziVCcQHNrHj-qiw": "2026-11-29T12:37:53.230445-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-11-29T12:37:54.965613-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-11-29T12:37:55.331415-08:00"
   },
-  "last_fallback": {}
+  "last_fallback": {
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-11-29T12:37:54.965613-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-11-29T12:37:55.331415-08:00"
+  }
 }

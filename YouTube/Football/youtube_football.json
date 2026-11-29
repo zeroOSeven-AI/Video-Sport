@@ -1,7 +1,7 @@
 {
-    "source": "SuperSport HNL",
-    "priority": 1.0,
-    "updated_at": "2026-11-29T10:29:42.053644+00:00",
+    "source": "Eredivisie",
+    "priority": 1.1,
+    "updated_at": "2026-11-29T20:37:54.963493+00:00",
     "videos": [
         {
             "video_id": "KWTioY9rZ4k",
@@ -163,6 +163,27 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=ZXC2a_lx4TM"
+        },
+        {
+            "video_id": "jJqN2R8w0p4",
+            "title": "PARMA-ROMA 1-5 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+            "published_at": "2026-11-23T16:00:19Z",
+            "published_ts": 1795449619,
+            "duration_seconds": 1223,
+            "thumbnail": "https://i.ytimg.com/vi/jJqN2R8w0p4/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights",
+                "extended highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=jJqN2R8w0p4"
         },
         {
             "video_id": "kEX6v73ZJCE",
@@ -2926,6 +2947,26 @@
                 "tore"
             ],
             "link": "https://www.youtube.com/watch?v=vtDmgirnjwI"
+        },
+        {
+            "video_id": "gr3zGAhrK4Q",
+            "title": "Fragwürdige rote Karte für Guimarães bei Portos Vier-Tore-Feuerwerk | FC Vizela - FC Porto",
+            "published_at": "2021-12-19T21:56:08Z",
+            "published_ts": 1639950968,
+            "duration_seconds": 236,
+            "thumbnail": "https://i.ytimg.com/vi/gr3zGAhrK4Q/hqdefault.jpg",
+            "source": "Liga Portugal",
+            "source_key": "liga_portugal",
+            "priority": 1.1,
+            "logo": "logo/liga_portugal.png",
+            "tags": [
+                "goals"
+            ],
+            "type": "goals",
+            "matched_keywords": [
+                "tore"
+            ],
+            "link": "https://www.youtube.com/watch?v=gr3zGAhrK4Q"
         },
         {
             "video_id": "_NjKvPkQfHg",

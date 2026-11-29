@@ -1,8 +1,70 @@
 {
     "source": "Formula 1",
     "priority": 3,
-    "updated_at": "2026-11-29T01:22:35.605590+00:00",
+    "updated_at": "2026-11-29T20:37:55.695135+00:00",
     "videos": [
+        {
+            "video_id": "G_FfByX4QBI",
+            "title": "Race Highlights | 2026 Qatar Grand Prix",
+            "published_at": "2026-11-29T18:38:49Z",
+            "published_ts": 1795977529,
+            "duration_seconds": 490,
+            "thumbnail": "https://i.ytimg.com/vi/G_FfByX4QBI/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "race"
+            ],
+            "type": "race",
+            "matched_keywords": [
+                "race highlights",
+                "race"
+            ],
+            "link": "https://www.youtube.com/watch?v=G_FfByX4QBI"
+        },
+        {
+            "video_id": "07bi4V9-cQk",
+            "title": "LIVE: Qatar Grand Prix Post-Race Show",
+            "published_at": "2026-11-29T18:37:02Z",
+            "published_ts": 1795977422,
+            "duration_seconds": 2496,
+            "thumbnail": "https://i.ytimg.com/vi/07bi4V9-cQk/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "race"
+            ],
+            "type": "race",
+            "matched_keywords": [
+                "race"
+            ],
+            "link": "https://www.youtube.com/watch?v=07bi4V9-cQk"
+        },
+        {
+            "video_id": "jVMtFjrA3mc",
+            "title": "F2 Feature Race Highlights | 2026 Qatar Grand Prix",
+            "published_at": "2026-11-29T17:33:43Z",
+            "published_ts": 1795973623,
+            "duration_seconds": 563,
+            "thumbnail": "https://i.ytimg.com/vi/jVMtFjrA3mc/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "race"
+            ],
+            "type": "race",
+            "matched_keywords": [
+                "race highlights",
+                "race"
+            ],
+            "link": "https://www.youtube.com/watch?v=jVMtFjrA3mc"
+        },
         {
             "video_id": "lobUp4hj2ts",
             "title": "Drivers React To Qualifying | 2026 Qatar Grand Prix",
