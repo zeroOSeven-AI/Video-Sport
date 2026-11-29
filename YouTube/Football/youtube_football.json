@@ -1,7 +1,7 @@
 {
-    "source": "Ligue 1 Official",
-    "priority": 1.1,
-    "updated_at": "2026-11-29T01:22:38.993257+00:00",
+    "source": "SuperSport HNL",
+    "priority": 1.0,
+    "updated_at": "2026-11-29T10:29:42.053644+00:00",
     "videos": [
         {
             "video_id": "KWTioY9rZ4k",
@@ -143,6 +143,26 @@
                 "todos los goles"
             ],
             "link": "https://www.youtube.com/watch?v=iR0ZsDF-oAU"
+        },
+        {
+            "video_id": "ZXC2a_lx4TM",
+            "title": "Başakşehir - Çorum FK  - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-23T19:24:46Z",
+            "published_ts": 1795461886,
+            "duration_seconds": 510,
+            "thumbnail": "https://i.ytimg.com/vi/ZXC2a_lx4TM/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=ZXC2a_lx4TM"
         },
         {
             "video_id": "kEX6v73ZJCE",
@@ -385,6 +405,47 @@
             "link": "https://www.youtube.com/watch?v=jGoR3l7RW6I"
         },
         {
+            "video_id": "q8b6kZ-VfZ8",
+            "title": "Bursaspor - Sivasspor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+            "published_at": "2026-11-22T18:18:24Z",
+            "published_ts": 1795371504,
+            "duration_seconds": 263,
+            "thumbnail": "https://i.ytimg.com/vi/q8b6kZ-VfZ8/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "maç özeti",
+                "mac ozeti"
+            ],
+            "link": "https://www.youtube.com/watch?v=q8b6kZ-VfZ8"
+        },
+        {
+            "video_id": "8vtrhYu86TM",
+            "title": "Trabzonspor - Eyüpspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-22T18:15:17Z",
+            "published_ts": 1795371317,
+            "duration_seconds": 329,
+            "thumbnail": "https://i.ytimg.com/vi/8vtrhYu86TM/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=8vtrhYu86TM"
+        },
+        {
             "video_id": "sqcfFd7nbOk",
             "title": "Kasımpaşa - Alanyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
             "published_at": "2026-11-22T15:39:18Z",
@@ -403,6 +464,46 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=sqcfFd7nbOk"
+        },
+        {
+            "video_id": "JAELvhWqpZY",
+            "title": "Konyaspor - Beşiktaş - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-22T15:37:39Z",
+            "published_ts": 1795361859,
+            "duration_seconds": 554,
+            "thumbnail": "https://i.ytimg.com/vi/JAELvhWqpZY/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=JAELvhWqpZY"
+        },
+        {
+            "video_id": "tkDlEqIk1Ic",
+            "title": "Erzurumspor FK - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-22T14:41:51Z",
+            "published_ts": 1795358511,
+            "duration_seconds": 428,
+            "thumbnail": "https://i.ytimg.com/vi/tkDlEqIk1Ic/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=tkDlEqIk1Ic"
         },
         {
             "video_id": "Z5jPiXu4jvg",
@@ -1014,6 +1115,86 @@
                 "resumen"
             ],
             "link": "https://www.youtube.com/watch?v=wdtYGRqHv-M"
+        },
+        {
+            "video_id": "EWaqy239c58",
+            "title": "Beşiktaş - Gençlerbirliği - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-08T20:10:27Z",
+            "published_ts": 1794168627,
+            "duration_seconds": 454,
+            "thumbnail": "https://i.ytimg.com/vi/EWaqy239c58/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=EWaqy239c58"
+        },
+        {
+            "video_id": "4OO30lpjCuE",
+            "title": "Çaykur Rizespor - Erzurumspor FK  - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-08T12:40:42Z",
+            "published_ts": 1794141642,
+            "duration_seconds": 400,
+            "thumbnail": "https://i.ytimg.com/vi/4OO30lpjCuE/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=4OO30lpjCuE"
+        },
+        {
+            "video_id": "Txo9huLq6yE",
+            "title": "Göztepe - Başakşehir - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-07T18:45:32Z",
+            "published_ts": 1794077132,
+            "duration_seconds": 423,
+            "thumbnail": "https://i.ytimg.com/vi/Txo9huLq6yE/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=Txo9huLq6yE"
+        },
+        {
+            "video_id": "3o0zRUFFogM",
+            "title": "Galatasaray - Amed SF  - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-07T18:16:10Z",
+            "published_ts": 1794075370,
+            "duration_seconds": 586,
+            "thumbnail": "https://i.ytimg.com/vi/3o0zRUFFogM/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=3o0zRUFFogM"
         },
         {
             "video_id": "jVGdLIiWpcQ",
@@ -2685,6 +2866,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=G_jKROGpWHM"
+        },
+        {
+            "video_id": "6WIes81gR5M",
+            "title": "EVERY Weekend Goal | Matchweek 3 | 2026/27 Premier League Highlights",
+            "published_at": "2026-09-06T21:00:39Z",
+            "published_ts": 1788728439,
+            "duration_seconds": 211,
+            "thumbnail": "https://i.ytimg.com/vi/6WIes81gR5M/hqdefault.jpg",
+            "source": "Premier League Official",
+            "source_key": "premier_league_official",
+            "priority": 1.5,
+            "logo": "logo/premier_league_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=6WIes81gR5M"
         },
         {
             "video_id": "LGxFZfSsn34",
