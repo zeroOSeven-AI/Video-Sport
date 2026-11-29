@@ -1,8 +1,28 @@
 {
-    "source": "Eredivisie",
+    "source": "Ligue 1 Official",
     "priority": 1.1,
-    "updated_at": "2026-11-28T20:11:39.791760+00:00",
+    "updated_at": "2026-11-29T01:22:38.993257+00:00",
     "videos": [
+        {
+            "video_id": "KWTioY9rZ4k",
+            "title": "COMO-JUVENTUS 2-0 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+            "published_at": "2026-11-27T10:00:32Z",
+            "published_ts": 1795773632,
+            "duration_seconds": 702,
+            "thumbnail": "https://i.ytimg.com/vi/KWTioY9rZ4k/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=KWTioY9rZ4k"
+        },
         {
             "video_id": "fpd0PEZoLsU",
             "title": "ALL ROUND 11 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
@@ -62,6 +82,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=g7JaDbummIM"
+        },
+        {
+            "video_id": "i21tuQcunpg",
+            "title": "MONZA FIRE THROUGH 🔥 | MONZA-FIORENTINA CINEMATIC HIGHLIGHTS | Serie A 2026/27",
+            "published_at": "2026-11-25T20:00:23Z",
+            "published_ts": 1795636823,
+            "duration_seconds": 208,
+            "thumbnail": "https://i.ytimg.com/vi/i21tuQcunpg/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=i21tuQcunpg"
         },
         {
             "video_id": "rdH-60e-48Q",

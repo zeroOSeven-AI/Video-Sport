@@ -1,15 +1,15 @@
 {
   "date": "2026-11-28",
-  "total_used": 16,
-  "fallback_used": 0,
+  "total_used": 24,
+  "fallback_used": 8,
   "domain_used": {
-    "Football": 14,
-    "F1": 2,
+    "Football": 20,
+    "F1": 4,
     "MotoGP": 0
   },
   "domain_fallback_used": {
-    "Football": 0,
-    "F1": 0,
+    "Football": 6,
+    "F1": 2,
     "MotoGP": 0
   },
   "last_query": {
@@ -22,7 +22,24 @@
     "football:Ligue 1:7966138:UCQsH5XtIc9hONE1BQjucM0g": "2026-11-28T12:11:38.943719-08:00",
     "football:Liga Portugal:7977705:UCnr9M2KCziVCcQHNrHj-qiw": "2026-11-28T12:11:35.986152-08:00",
     "f1:Qatar Grand Prix:Qualifying:2026-11-28T18:00:00+00:00:UCB_qr75-ydFVKSF9Dmo6izg": "2026-11-28T12:11:35.515066-08:00",
-    "football:Eredivisie:7965833:UCbw_H0qCrwYFKMXrUMxpy0g": "2026-11-28T12:11:39.400275-08:00"
+    "football:Eredivisie:7965833:UCbw_H0qCrwYFKMXrUMxpy0g": "2026-11-28T12:11:39.400275-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-11-28T17:22:34.561573-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-11-28T17:22:35.071568-08:00",
+    "football:fallback:UCyGa1YEx9ST66rYrJTGIKOw": "2026-11-28T17:22:35.609834-08:00",
+    "football:fallback:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-11-28T17:22:36.081699-08:00",
+    "football:fallback:UC6UL29enLNe4mqwTfAyeNuw": "2026-11-28T17:22:36.620051-08:00",
+    "football:fallback:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-11-28T17:22:37.157559-08:00",
+    "football:fallback:UCBJeMCIeLQos7wacox4hmLQ": "2026-11-28T17:22:37.831917-08:00",
+    "football:fallback:UCQsH5XtIc9hONE1BQjucM0g": "2026-11-28T17:22:38.444334-08:00"
   },
-  "last_fallback": {}
+  "last_fallback": {
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-11-28T17:22:34.561573-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-11-28T17:22:35.071568-08:00",
+    "football:fallback:UCyGa1YEx9ST66rYrJTGIKOw": "2026-11-28T17:22:35.609834-08:00",
+    "football:fallback:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-11-28T17:22:36.081699-08:00",
+    "football:fallback:UC6UL29enLNe4mqwTfAyeNuw": "2026-11-28T17:22:36.620051-08:00",
+    "football:fallback:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-11-28T17:22:37.157559-08:00",
+    "football:fallback:UCBJeMCIeLQos7wacox4hmLQ": "2026-11-28T17:22:37.831917-08:00",
+    "football:fallback:UCQsH5XtIc9hONE1BQjucM0g": "2026-11-28T17:22:38.444334-08:00"
+  }
 }
