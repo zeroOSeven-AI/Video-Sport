@@ -1,8 +1,209 @@
 {
-    "source": "Eredivisie",
-    "priority": 1.1,
-    "updated_at": "2026-11-29T20:37:54.963493+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-11-30T03:30:28.864603+00:00",
     "videos": [
+        {
+            "video_id": "gOwCDEkdALo",
+            "title": "Comeback In Stoppage Time! | MAINZ 05 - UNION BERLIN | Highlights | Matchday 11 – Bundesliga 2026/27",
+            "published_at": "2026-11-29T23:00:24Z",
+            "published_ts": 1795993224,
+            "duration_seconds": 185,
+            "thumbnail": "https://i.ytimg.com/vi/gOwCDEkdALo/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=gOwCDEkdALo"
+        },
+        {
+            "video_id": "LFoI6dq-n0Y",
+            "title": "Twice Pegged Back! | VFB STUTTGART - EINTRACHT FRANKFURT | Highlights | Matchday 11 – Bundesliga",
+            "published_at": "2026-11-29T23:00:20Z",
+            "published_ts": 1795993220,
+            "duration_seconds": 241,
+            "thumbnail": "https://i.ytimg.com/vi/LFoI6dq-n0Y/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=LFoI6dq-n0Y"
+        },
+        {
+            "video_id": "tVlC7DCIzsM",
+            "title": "All Highlights | Bundesliga | Matchday 11",
+            "published_at": "2026-11-29T23:00:14Z",
+            "published_ts": 1795993214,
+            "duration_seconds": 1967,
+            "thumbnail": "https://i.ytimg.com/vi/tVlC7DCIzsM/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=tVlC7DCIzsM"
+        },
+        {
+            "video_id": "RHQBhxlG2I0",
+            "title": "Floodlight Thriller! | WERDER BREMEN - BORUSSIA M'GLADBACH | Highlights | MD 11 – Bundesliga",
+            "published_at": "2026-11-29T23:00:11Z",
+            "published_ts": 1795993211,
+            "duration_seconds": 242,
+            "thumbnail": "https://i.ytimg.com/vi/RHQBhxlG2I0/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=RHQBhxlG2I0"
+        },
+        {
+            "video_id": "0VgtEwZ2yzU",
+            "title": "Historic Win For Paderborn! | SC PADERBORN - SCHALKE 04 | Highlights | Matchday 11 – Bundesliga",
+            "published_at": "2026-11-29T23:00:08Z",
+            "published_ts": 1795993208,
+            "duration_seconds": 242,
+            "thumbnail": "https://i.ytimg.com/vi/0VgtEwZ2yzU/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=0VgtEwZ2yzU"
+        },
+        {
+            "video_id": "kPYmdPIVjc8",
+            "title": "FIVE GOALS, HAT-TRICK AND A BRACE! | 1. FC KÖLN - SV ELVERSBERG | Highlights | MD 11 – Bundesliga",
+            "published_at": "2026-11-29T23:00:07Z",
+            "published_ts": 1795993207,
+            "duration_seconds": 184,
+            "thumbnail": "https://i.ytimg.com/vi/kPYmdPIVjc8/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=kPYmdPIVjc8"
+        },
+        {
+            "video_id": "0eCSlRuTsP8",
+            "title": "Huge Point Against Bayern! | HAMBURGER SV - FC BAYERN | Highlights | Matchday 11 – Bundesliga 26/27",
+            "published_at": "2026-11-29T23:00:05Z",
+            "published_ts": 1795993205,
+            "duration_seconds": 188,
+            "thumbnail": "https://i.ytimg.com/vi/0eCSlRuTsP8/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=0eCSlRuTsP8"
+        },
+        {
+            "video_id": "H7124DPsEsI",
+            "title": "What A Comeback! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | Matchday 11 – Bundesliga",
+            "published_at": "2026-11-29T23:00:04Z",
+            "published_ts": 1795993204,
+            "duration_seconds": 245,
+            "thumbnail": "https://i.ytimg.com/vi/H7124DPsEsI/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=H7124DPsEsI"
+        },
+        {
+            "video_id": "qjh9ed1f5ns",
+            "title": "RB Strikes Back LATE! | SC FREIBURG - RB LEIPZIG | Highlights | Matchday 11 – Bundesliga 2026/27",
+            "published_at": "2026-11-29T23:00:03Z",
+            "published_ts": 1795993203,
+            "duration_seconds": 241,
+            "thumbnail": "https://i.ytimg.com/vi/qjh9ed1f5ns/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=qjh9ed1f5ns"
+        },
+        {
+            "video_id": "gha7xIkWFgo",
+            "title": "EVERY Goal In Matchweek 12 | 2026/27 Premier League Highlights",
+            "published_at": "2026-11-29T22:01:16Z",
+            "published_ts": 1795989676,
+            "duration_seconds": 289,
+            "thumbnail": "https://i.ytimg.com/vi/gha7xIkWFgo/hqdefault.jpg",
+            "source": "Premier League Official",
+            "source_key": "premier_league_official",
+            "priority": 1.5,
+            "logo": "logo/premier_league_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights",
+                "every goal"
+            ],
+            "link": "https://www.youtube.com/watch?v=gha7xIkWFgo"
+        },
         {
             "video_id": "KWTioY9rZ4k",
             "title": "COMO-JUVENTUS 2-0 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
