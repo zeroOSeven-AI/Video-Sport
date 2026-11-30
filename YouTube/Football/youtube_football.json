@@ -1,7 +1,7 @@
 {
-    "source": "LaLiga Official",
-    "priority": 1.3,
-    "updated_at": "2026-11-30T03:30:28.864603+00:00",
+    "source": "Liga Portugal",
+    "priority": 1.1,
+    "updated_at": "2026-11-30T15:34:09.314541+00:00",
     "videos": [
         {
             "video_id": "gOwCDEkdALo",
@@ -728,6 +728,26 @@
             "link": "https://www.youtube.com/watch?v=tkDlEqIk1Ic"
         },
         {
+            "video_id": "CK058_bUGA4",
+            "title": "Amed SF - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-21T15:30:37Z",
+            "published_ts": 1795275037,
+            "duration_seconds": 431,
+            "thumbnail": "https://i.ytimg.com/vi/CK058_bUGA4/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=CK058_bUGA4"
+        },
+        {
             "video_id": "Z5jPiXu4jvg",
             "title": "EVERY Women's Champions League Goal From Matchday 5 | Highlights",
             "published_at": "2026-11-20T14:20:01Z",
@@ -1357,6 +1377,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=EWaqy239c58"
+        },
+        {
+            "video_id": "A64MM_6Vxek",
+            "title": "Alanyaspor - Trabzonspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-08T17:43:38Z",
+            "published_ts": 1794159818,
+            "duration_seconds": 386,
+            "thumbnail": "https://i.ytimg.com/vi/A64MM_6Vxek/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=A64MM_6Vxek"
         },
         {
             "video_id": "4OO30lpjCuE",
