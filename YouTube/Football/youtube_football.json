@@ -1,8 +1,49 @@
 {
     "source": "LaLiga Official",
     "priority": 1.3,
-    "updated_at": "2026-12-01T06:57:02.732299+00:00",
+    "updated_at": "2026-12-02T05:51:35.211461+00:00",
     "videos": [
+        {
+            "video_id": "yBd_dKCu2OU",
+            "title": "NICO WILLIAMS llega a 25 GOLES y 25 ASISTENCIAS en LALIGA EA SPORTS",
+            "published_at": "2026-12-01T19:00:10Z",
+            "published_ts": 1796151610,
+            "duration_seconds": 1857,
+            "thumbnail": "https://i.ytimg.com/vi/yBd_dKCu2OU/hqdefault.jpg",
+            "source": "LaLiga Official",
+            "source_key": "laliga_official",
+            "priority": 1.3,
+            "logo": "logo/laliga_official.png",
+            "tags": [
+                "goals"
+            ],
+            "type": "goals",
+            "matched_keywords": [
+                "goles"
+            ],
+            "link": "https://www.youtube.com/watch?v=yBd_dKCu2OU"
+        },
+        {
+            "video_id": "AEYXlIDVyRw",
+            "title": "TODOS LOS GOLES de la JORNADA 14 | LALIGA EA SPORTS 2026/27",
+            "published_at": "2026-12-01T11:00:22Z",
+            "published_ts": 1796122822,
+            "duration_seconds": 743,
+            "thumbnail": "https://i.ytimg.com/vi/AEYXlIDVyRw/hqdefault.jpg",
+            "source": "LaLiga Official",
+            "source_key": "laliga_official",
+            "priority": 1.3,
+            "logo": "logo/laliga_official.png",
+            "tags": [
+                "goals"
+            ],
+            "type": "goals",
+            "matched_keywords": [
+                "goles",
+                "todos los goles"
+            ],
+            "link": "https://www.youtube.com/watch?v=AEYXlIDVyRw"
+        },
         {
             "video_id": "gOwCDEkdALo",
             "title": "Comeback In Stoppage Time! | MAINZ 05 - UNION BERLIN | Highlights | Matchday 11 – Bundesliga 2026/27",
