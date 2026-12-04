@@ -1,35 +1,24 @@
 {
-  "date": "2026-12-02",
-  "total_used": 8,
-  "fallback_used": 8,
+  "date": "2026-12-03",
+  "total_used": 3,
+  "fallback_used": 2,
   "domain_used": {
-    "Football": 4,
-    "F1": 2,
+    "Football": 0,
+    "F1": 1,
     "MotoGP": 2
   },
   "domain_fallback_used": {
-    "Football": 4,
-    "F1": 2,
+    "Football": 0,
+    "F1": 0,
     "MotoGP": 2
   },
   "last_query": {
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-02T23:30:30.802796-08:00",
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-02T23:30:31.172362-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-02T23:30:31.573655-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-02T23:30:31.954269-08:00",
-    "football:fallback:UCyGa1YEx9ST66rYrJTGIKOw": "2026-12-02T23:30:32.321331-08:00",
-    "football:fallback:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-12-02T23:30:32.750803-08:00",
-    "football:fallback:UC6UL29enLNe4mqwTfAyeNuw": "2026-12-02T23:30:33.260461-08:00",
-    "football:fallback:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-12-02T23:30:33.696059-08:00"
+    "f1:Abu Dhabi Grand Prix:FirstPractice:2026-12-04T09:30:00+00:00:UCB_qr75-ydFVKSF9Dmo6izg": "2026-12-03T22:52:33.938049-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-03T22:52:34.381727-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-03T22:52:34.818114-08:00"
   },
   "last_fallback": {
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-02T23:30:30.802796-08:00",
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-02T23:30:31.172362-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-02T23:30:31.573655-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-02T23:30:31.954269-08:00",
-    "football:fallback:UCyGa1YEx9ST66rYrJTGIKOw": "2026-12-02T23:30:32.321331-08:00",
-    "football:fallback:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-12-02T23:30:32.750803-08:00",
-    "football:fallback:UC6UL29enLNe4mqwTfAyeNuw": "2026-12-02T23:30:33.260461-08:00",
-    "football:fallback:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-12-02T23:30:33.696059-08:00"
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-03T22:52:34.381727-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-03T22:52:34.818114-08:00"
   }
 }

@@ -1,7 +1,7 @@
 {
     "source": "Formula 1",
     "priority": 3,
-    "updated_at": "2026-12-03T07:30:31.571418+00:00",
+    "updated_at": "2026-12-04T06:52:34.380225+00:00",
     "videos": [
         {
             "video_id": "DKdixNrWU4Q",
@@ -821,6 +821,27 @@
                 "qualifying"
             ],
             "link": "https://www.youtube.com/watch?v=tEEGnZna3Gc"
+        },
+        {
+            "video_id": "zM4cNh5YRek",
+            "title": "FP1 Highlights | 2026 Mexico City Grand Prix",
+            "published_at": "2026-10-30T21:33:38Z",
+            "published_ts": 1793396018,
+            "duration_seconds": 268,
+            "thumbnail": "https://i.ytimg.com/vi/zM4cNh5YRek/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "fp1 highlights",
+                "fp1"
+            ],
+            "link": "https://www.youtube.com/watch?v=zM4cNh5YRek"
         },
         {
             "video_id": "OuXe2B6Hno4",
