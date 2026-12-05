@@ -1,7 +1,7 @@
 {
-    "source": "Liga Portugal",
+    "source": "Ligue 1 Official",
     "priority": 1.1,
-    "updated_at": "2026-12-04T17:04:19.795125+00:00",
+    "updated_at": "2026-12-05T10:48:02.514860+00:00",
     "videos": [
         {
             "video_id": "Tu3rj2xz2NY",
@@ -83,6 +83,26 @@
                 "todos los goles"
             ],
             "link": "https://www.youtube.com/watch?v=AEYXlIDVyRw"
+        },
+        {
+            "video_id": "VTqKxq0NxZE",
+            "title": "TOUS LES BUTS de la 12ème journée | Ligue 1 McDonald's 26/27",
+            "published_at": "2026-11-29T23:26:58Z",
+            "published_ts": 1795994818,
+            "duration_seconds": 700,
+            "thumbnail": "https://i.ytimg.com/vi/VTqKxq0NxZE/hqdefault.jpg",
+            "source": "Ligue 1 Official",
+            "source_key": "ligue_1_official",
+            "priority": 1.1,
+            "logo": "logo/ligue_1_official.png",
+            "tags": [
+                "goals"
+            ],
+            "type": "goals",
+            "matched_keywords": [
+                "buts"
+            ],
+            "link": "https://www.youtube.com/watch?v=VTqKxq0NxZE"
         },
         {
             "video_id": "gOwCDEkdALo",
@@ -286,6 +306,27 @@
             "link": "https://www.youtube.com/watch?v=gha7xIkWFgo"
         },
         {
+            "video_id": "Hom-XERzguk",
+            "title": "Vanspor FK - Bursaspor | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+            "published_at": "2026-11-28T15:25:55Z",
+            "published_ts": 1795879555,
+            "duration_seconds": 325,
+            "thumbnail": "https://i.ytimg.com/vi/Hom-XERzguk/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "maç özeti",
+                "mac ozeti"
+            ],
+            "link": "https://www.youtube.com/watch?v=Hom-XERzguk"
+        },
+        {
             "video_id": "EqazNEB4Sqc",
             "title": "Samsunspor - Gençlerbirliği - Highlights/Özet | Trendyol Süper Lig - 2026/27",
             "published_at": "2026-11-28T15:16:16Z",
@@ -306,6 +347,27 @@
             "link": "https://www.youtube.com/watch?v=EqazNEB4Sqc"
         },
         {
+            "video_id": "Y5Q29kltuWI",
+            "title": "Sivasspor - Bodrum FK | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+            "published_at": "2026-11-28T13:43:11Z",
+            "published_ts": 1795873391,
+            "duration_seconds": 383,
+            "thumbnail": "https://i.ytimg.com/vi/Y5Q29kltuWI/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "maç özeti",
+                "mac ozeti"
+            ],
+            "link": "https://www.youtube.com/watch?v=Y5Q29kltuWI"
+        },
+        {
             "video_id": "s5xJFz-isTc",
             "title": "Çaykur Rizespor - Kasımpaşa - Highlights/Özet | Trendyol Süper Lig - 2026/27",
             "published_at": "2026-11-27T19:41:24Z",
@@ -324,6 +386,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=s5xJFz-isTc"
+        },
+        {
+            "video_id": "ItOMfYu5uFs",
+            "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-27T19:39:31Z",
+            "published_ts": 1795808371,
+            "duration_seconds": 357,
+            "thumbnail": "https://i.ytimg.com/vi/ItOMfYu5uFs/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=ItOMfYu5uFs"
         },
         {
             "video_id": "KWTioY9rZ4k",
@@ -2182,6 +2264,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=3JwA4ex0G5Q"
+        },
+        {
+            "video_id": "LEr7TH3QJMs",
+            "title": "Reis And Füllkrug Do It Again! | MAINZ 05 - WERDER BREMEN | Highlights | Matchday 7 – Bundesliga",
+            "published_at": "2026-10-25T23:00:11Z",
+            "published_ts": 1792969211,
+            "duration_seconds": 241,
+            "thumbnail": "https://i.ytimg.com/vi/LEr7TH3QJMs/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=LEr7TH3QJMs"
         },
         {
             "video_id": "bigxu9WNRdo",

@@ -1,8 +1,70 @@
 {
     "source": "Formula 1",
     "priority": 3,
-    "updated_at": "2026-12-04T06:52:34.380225+00:00",
+    "updated_at": "2026-12-05T10:47:58.988568+00:00",
     "videos": [
+        {
+            "video_id": "8uRld8sRagY",
+            "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
+            "published_at": "2026-12-04T15:26:49Z",
+            "published_ts": 1796398009,
+            "duration_seconds": 277,
+            "thumbnail": "https://i.ytimg.com/vi/8uRld8sRagY/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "fp2 highlights",
+                "fp2"
+            ],
+            "link": "https://www.youtube.com/watch?v=8uRld8sRagY"
+        },
+        {
+            "video_id": "1l_DHESJufo",
+            "title": "FP1 Highlights | 2026 Abu Dhabi Grand Prix",
+            "published_at": "2026-12-04T12:04:25Z",
+            "published_ts": 1796385865,
+            "duration_seconds": 241,
+            "thumbnail": "https://i.ytimg.com/vi/1l_DHESJufo/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "fp1 highlights",
+                "fp1"
+            ],
+            "link": "https://www.youtube.com/watch?v=1l_DHESJufo"
+        },
+        {
+            "video_id": "ke6hJZraIz4",
+            "title": "Drivers Look Ahead To Race Weekend | 2026 Abu Dhabi Grand Prix",
+            "published_at": "2026-12-03T17:32:01Z",
+            "published_ts": 1796319121,
+            "duration_seconds": 896,
+            "thumbnail": "https://i.ytimg.com/vi/ke6hJZraIz4/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "race"
+            ],
+            "type": "race",
+            "matched_keywords": [
+                "race"
+            ],
+            "link": "https://www.youtube.com/watch?v=ke6hJZraIz4"
+        },
         {
             "video_id": "DKdixNrWU4Q",
             "title": "Drivers React After The Race | 2026 Qatar Grand Prix",
