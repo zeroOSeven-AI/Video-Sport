@@ -1,8 +1,71 @@
 {
     "source": "Formula 1",
     "priority": 3,
-    "updated_at": "2026-12-05T10:47:58.988568+00:00",
+    "updated_at": "2026-12-05T20:34:40.527288+00:00",
     "videos": [
+        {
+            "video_id": "slwwnfLeQyM",
+            "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
+            "published_at": "2026-12-05T15:44:26Z",
+            "published_ts": 1796485466,
+            "duration_seconds": 481,
+            "thumbnail": "https://i.ytimg.com/vi/slwwnfLeQyM/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "qualifying"
+            ],
+            "type": "qualifying",
+            "matched_keywords": [
+                "qualifying highlights",
+                "qualifying"
+            ],
+            "link": "https://www.youtube.com/watch?v=slwwnfLeQyM"
+        },
+        {
+            "video_id": "ONgesYrBVX4",
+            "title": "F2 Sprint Race Highlights | 2026 Abu Dhabi Grand Prix",
+            "published_at": "2026-12-05T15:36:56Z",
+            "published_ts": 1796485016,
+            "duration_seconds": 523,
+            "thumbnail": "https://i.ytimg.com/vi/ONgesYrBVX4/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "race"
+            ],
+            "type": "race",
+            "matched_keywords": [
+                "race highlights",
+                "race"
+            ],
+            "link": "https://www.youtube.com/watch?v=ONgesYrBVX4"
+        },
+        {
+            "video_id": "VZ2URRpmYt8",
+            "title": "FP3 Highlights | 2026 Abu Dhabi Grand Prix",
+            "published_at": "2026-12-05T13:17:45Z",
+            "published_ts": 1796476665,
+            "duration_seconds": 272,
+            "thumbnail": "https://i.ytimg.com/vi/VZ2URRpmYt8/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "fp3 highlights",
+                "fp3"
+            ],
+            "link": "https://www.youtube.com/watch?v=VZ2URRpmYt8"
+        },
         {
             "video_id": "8uRld8sRagY",
             "title": "FP2 Highlights | 2026 Abu Dhabi Grand Prix",
