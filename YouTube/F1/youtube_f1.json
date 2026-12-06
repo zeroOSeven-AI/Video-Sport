@@ -1,8 +1,28 @@
 {
     "source": "Formula 1",
     "priority": 3,
-    "updated_at": "2026-12-05T20:34:40.527288+00:00",
+    "updated_at": "2026-12-06T03:18:35.398730+00:00",
     "videos": [
+        {
+            "video_id": "7blP3njKjfM",
+            "title": "Drivers React To Qualifying | 2026 Abu Dhabi Grand Prix",
+            "published_at": "2026-12-05T17:53:51Z",
+            "published_ts": 1796493231,
+            "duration_seconds": 720,
+            "thumbnail": "https://i.ytimg.com/vi/7blP3njKjfM/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "qualifying"
+            ],
+            "type": "qualifying",
+            "matched_keywords": [
+                "qualifying"
+            ],
+            "link": "https://www.youtube.com/watch?v=7blP3njKjfM"
+        },
         {
             "video_id": "slwwnfLeQyM",
             "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",

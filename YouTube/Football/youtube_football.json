@@ -1,7 +1,7 @@
 {
-    "source": "Eredivisie",
-    "priority": 1.1,
-    "updated_at": "2026-12-05T20:34:39.631760+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-12-06T03:18:38.925271+00:00",
     "videos": [
         {
             "video_id": "Tu3rj2xz2NY",
@@ -22,6 +22,27 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=Tu3rj2xz2NY"
+        },
+        {
+            "video_id": "_ySYnsbuXtE",
+            "title": "EVERY Goal from Matchweek 13 | 2026/27 Premier League Highlights",
+            "published_at": "2026-12-04T08:00:04Z",
+            "published_ts": 1796371204,
+            "duration_seconds": 253,
+            "thumbnail": "https://i.ytimg.com/vi/_ySYnsbuXtE/hqdefault.jpg",
+            "source": "Premier League Official",
+            "source_key": "premier_league_official",
+            "priority": 1.5,
+            "logo": "logo/premier_league_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights",
+                "every goal"
+            ],
+            "link": "https://www.youtube.com/watch?v=_ySYnsbuXtE"
         },
         {
             "video_id": "DgDKjAECYV4",
