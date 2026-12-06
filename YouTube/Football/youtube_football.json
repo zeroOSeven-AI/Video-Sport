@@ -1,7 +1,7 @@
 {
-    "source": "LaLiga Official",
-    "priority": 1.3,
-    "updated_at": "2026-12-06T03:18:38.925271+00:00",
+    "source": "beIN SPORTS Türkiye",
+    "priority": 1.1,
+    "updated_at": "2026-12-06T13:34:36.132870+00:00",
     "videos": [
         {
             "video_id": "Tu3rj2xz2NY",
@@ -1031,6 +1031,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=2nTTdLj7L_4"
+        },
+        {
+            "video_id": "yXlVPEBNKi0",
+            "title": "Gençlerbirliği - Gaziantep FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-21T13:56:32Z",
+            "published_ts": 1795269392,
+            "duration_seconds": 455,
+            "thumbnail": "https://i.ytimg.com/vi/yXlVPEBNKi0/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=yXlVPEBNKi0"
         },
         {
             "video_id": "Z5jPiXu4jvg",
