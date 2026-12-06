@@ -1,8 +1,70 @@
 {
     "source": "Formula 1",
     "priority": 3,
-    "updated_at": "2026-12-06T03:18:35.398730+00:00",
+    "updated_at": "2026-12-06T21:56:49.992652+00:00",
     "videos": [
+        {
+            "video_id": "z7fVLYCN3fc",
+            "title": "LIVE: Abu Dhabi Grand Prix Post-Race Show",
+            "published_at": "2026-12-06T16:06:44Z",
+            "published_ts": 1796573204,
+            "duration_seconds": 3681,
+            "thumbnail": "https://i.ytimg.com/vi/z7fVLYCN3fc/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "race"
+            ],
+            "type": "race",
+            "matched_keywords": [
+                "race"
+            ],
+            "link": "https://www.youtube.com/watch?v=z7fVLYCN3fc"
+        },
+        {
+            "video_id": "gYVEQWkpIMA",
+            "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+            "published_at": "2026-12-06T15:27:19Z",
+            "published_ts": 1796570839,
+            "duration_seconds": 492,
+            "thumbnail": "https://i.ytimg.com/vi/gYVEQWkpIMA/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "race"
+            ],
+            "type": "race",
+            "matched_keywords": [
+                "race highlights",
+                "race"
+            ],
+            "link": "https://www.youtube.com/watch?v=gYVEQWkpIMA"
+        },
+        {
+            "video_id": "UWM8WvtjiYU",
+            "title": "F2 Feature Race Highlights | 2026 Abu Dhabi Grand Prix",
+            "published_at": "2026-12-06T13:10:56Z",
+            "published_ts": 1796562656,
+            "duration_seconds": 496,
+            "thumbnail": "https://i.ytimg.com/vi/UWM8WvtjiYU/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "race"
+            ],
+            "type": "race",
+            "matched_keywords": [
+                "race highlights",
+                "race"
+            ],
+            "link": "https://www.youtube.com/watch?v=UWM8WvtjiYU"
+        },
         {
             "video_id": "7blP3njKjfM",
             "title": "Drivers React To Qualifying | 2026 Abu Dhabi Grand Prix",

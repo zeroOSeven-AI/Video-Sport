@@ -1,7 +1,7 @@
 {
-    "source": "beIN SPORTS Türkiye",
+    "source": "Liga Portugal",
     "priority": 1.1,
-    "updated_at": "2026-12-06T13:34:36.132870+00:00",
+    "updated_at": "2026-12-06T21:56:49.116215+00:00",
     "videos": [
         {
             "video_id": "Tu3rj2xz2NY",
@@ -589,6 +589,27 @@
                 "todos los goles"
             ],
             "link": "https://www.youtube.com/watch?v=iR0ZsDF-oAU"
+        },
+        {
+            "video_id": "dC6DwrxLmkA",
+            "title": "MILAN-FROSINONE 5-1 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+            "published_at": "2026-11-24T10:00:13Z",
+            "published_ts": 1795514413,
+            "duration_seconds": 1227,
+            "thumbnail": "https://i.ytimg.com/vi/dC6DwrxLmkA/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights",
+                "extended highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=dC6DwrxLmkA"
         },
         {
             "video_id": "ZXC2a_lx4TM",
