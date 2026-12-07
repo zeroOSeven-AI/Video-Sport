@@ -1,8 +1,209 @@
 {
-    "source": "Liga Portugal",
-    "priority": 1.1,
-    "updated_at": "2026-12-06T21:56:49.116215+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-12-07T03:34:08.321075+00:00",
     "videos": [
+        {
+            "video_id": "MumcWIRg4sk",
+            "title": "Own Goal Sparks Comeback!! | EINTRACHT FRANKFURT - WERDER BREMEN | Highlights | MD 12 – Bundesliga",
+            "published_at": "2026-12-06T23:00:39Z",
+            "published_ts": 1796598039,
+            "duration_seconds": 234,
+            "thumbnail": "https://i.ytimg.com/vi/MumcWIRg4sk/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=MumcWIRg4sk"
+        },
+        {
+            "video_id": "8hRx3d6sBC0",
+            "title": "Ulreich Man Of The Match! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga",
+            "published_at": "2026-12-06T23:00:35Z",
+            "published_ts": 1796598035,
+            "duration_seconds": 245,
+            "thumbnail": "https://i.ytimg.com/vi/8hRx3d6sBC0/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=8hRx3d6sBC0"
+        },
+        {
+            "video_id": "fKyVEVvDZFw",
+            "title": "Mainz Comeback After BACKHEEL Brilliance! | RB LEIPZIG - MAINZ 05 | Highlights | MD 12 – Bundesliga",
+            "published_at": "2026-12-06T23:00:34Z",
+            "published_ts": 1796598034,
+            "duration_seconds": 189,
+            "thumbnail": "https://i.ytimg.com/vi/fKyVEVvDZFw/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=fKyVEVvDZFw"
+        },
+        {
+            "video_id": "XkcX_NBqIy8",
+            "title": "ALL HIGHLIGHTS | BUNDESLIGA | MATCHDAY 12",
+            "published_at": "2026-12-06T23:00:29Z",
+            "published_ts": 1796598029,
+            "duration_seconds": 1693,
+            "thumbnail": "https://i.ytimg.com/vi/XkcX_NBqIy8/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=XkcX_NBqIy8"
+        },
+        {
+            "video_id": "QGu3rjVsVjM",
+            "title": "THE REVIERDERBY IS BACK! | SCHALKE 04 - BORUSSIA DORTMUND | Highlights | Bundesliga",
+            "published_at": "2026-12-06T23:00:28Z",
+            "published_ts": 1796598028,
+            "duration_seconds": 233,
+            "thumbnail": "https://i.ytimg.com/vi/QGu3rjVsVjM/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=QGu3rjVsVjM"
+        },
+        {
+            "video_id": "DF1EvW2VOXE",
+            "title": "Kömür Seals The Deal! | FC AUGSBURG - 1. FC KÖLN | Highlights | Matchday 12 – Bundesliga 2026/27",
+            "published_at": "2026-12-06T23:00:27Z",
+            "published_ts": 1796598027,
+            "duration_seconds": 185,
+            "thumbnail": "https://i.ytimg.com/vi/DF1EvW2VOXE/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=DF1EvW2VOXE"
+        },
+        {
+            "video_id": "cwF3CkbDbDw",
+            "title": "It's HAT-TRICK SCHICK! | BAYER LEVERKUSEN -  M'GLADBACH | Highlights | MD 12 – Bundesliga",
+            "published_at": "2026-12-06T23:00:22Z",
+            "published_ts": 1796598022,
+            "duration_seconds": 243,
+            "thumbnail": "https://i.ytimg.com/vi/cwF3CkbDbDw/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=cwF3CkbDbDw"
+        },
+        {
+            "video_id": "uUB0whtzjoE",
+            "title": "DAGHIM Scores Historic Goal! | SC FREIBURG - HOFFENHEIM | Highlights | Matchday 12 – Bundesliga",
+            "published_at": "2026-12-06T23:00:12Z",
+            "published_ts": 1796598012,
+            "duration_seconds": 181,
+            "thumbnail": "https://i.ytimg.com/vi/uUB0whtzjoE/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=uUB0whtzjoE"
+        },
+        {
+            "video_id": "qRWJQoqD1Kc",
+            "title": "Capaldo Hits LAST-MINUTE Winner! | UNION BERLIN - HAMBURGER SV | Highlights | MD 12 – Bundesliga",
+            "published_at": "2026-12-06T23:00:12Z",
+            "published_ts": 1796598012,
+            "duration_seconds": 188,
+            "thumbnail": "https://i.ytimg.com/vi/qRWJQoqD1Kc/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=qRWJQoqD1Kc"
+        },
+        {
+            "video_id": "NQlZ2ADavLQ",
+            "title": "EVERY Goal from Matchweek 14 | 2026/27 Premier League Highlights",
+            "published_at": "2026-12-06T22:00:49Z",
+            "published_ts": 1796594449,
+            "duration_seconds": 218,
+            "thumbnail": "https://i.ytimg.com/vi/NQlZ2ADavLQ/hqdefault.jpg",
+            "source": "Premier League Official",
+            "source_key": "premier_league_official",
+            "priority": 1.5,
+            "logo": "logo/premier_league_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights",
+                "every goal"
+            ],
+            "link": "https://www.youtube.com/watch?v=NQlZ2ADavLQ"
+        },
         {
             "video_id": "Tu3rj2xz2NY",
             "title": "BOLOGNA-ROMA 0-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
