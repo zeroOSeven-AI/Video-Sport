@@ -1,8 +1,48 @@
 {
-    "source": "Liga Portugal",
-    "priority": 1.1,
-    "updated_at": "2026-12-07T15:29:46.762931+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-12-08T05:05:44.128218+00:00",
     "videos": [
+        {
+            "video_id": "KhV0NBcX3jw",
+            "title": "Barcelona vs Manchester City ⚔️ | Classic Highlights",
+            "published_at": "2026-12-07T17:00:15Z",
+            "published_ts": 1796662815,
+            "duration_seconds": 508,
+            "thumbnail": "https://i.ytimg.com/vi/KhV0NBcX3jw/hqdefault.jpg",
+            "source": "UEFA Official",
+            "source_key": "uefa_official",
+            "priority": 1.6,
+            "logo": "logo/uefa_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=KhV0NBcX3jw"
+        },
+        {
+            "video_id": "lHOyFNpXD_k",
+            "title": "El IMPARABLE gol de YAN DIOMANDE 🎯 |  ¡Los 10 MEJORES GOLES de NOVIEMBRE!",
+            "published_at": "2026-12-07T11:00:27Z",
+            "published_ts": 1796641227,
+            "duration_seconds": 484,
+            "thumbnail": "https://i.ytimg.com/vi/lHOyFNpXD_k/hqdefault.jpg",
+            "source": "LaLiga Official",
+            "source_key": "laliga_official",
+            "priority": 1.3,
+            "logo": "logo/laliga_official.png",
+            "tags": [
+                "goals"
+            ],
+            "type": "goals",
+            "matched_keywords": [
+                "goles"
+            ],
+            "link": "https://www.youtube.com/watch?v=lHOyFNpXD_k"
+        },
         {
             "video_id": "MumcWIRg4sk",
             "title": "Own Goal Sparks Comeback!! | EINTRACHT FRANKFURT - WERDER BREMEN | Highlights | MD 12 – Bundesliga",
