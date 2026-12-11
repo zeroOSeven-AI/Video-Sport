@@ -1,8 +1,89 @@
 {
-    "source": "UEFA Conference League",
-    "priority": 1.2,
-    "updated_at": "2026-12-10T10:28:40.898575+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-12-11T05:56:07.277384+00:00",
     "videos": [
+        {
+            "video_id": "AUzZRVcHmsw",
+            "title": "EVERY Champions League Goal From Matchday 6 | Highlights",
+            "published_at": "2026-12-10T18:16:47Z",
+            "published_ts": 1796926607,
+            "duration_seconds": 2054,
+            "thumbnail": "https://i.ytimg.com/vi/AUzZRVcHmsw/hqdefault.jpg",
+            "source": "UEFA Official",
+            "source_key": "uefa_official",
+            "priority": 1.6,
+            "logo": "logo/uefa_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=AUzZRVcHmsw"
+        },
+        {
+            "video_id": "XtNIAxKObgI",
+            "title": "Liverpool vs Porto ⚔️ | Classic Highlights",
+            "published_at": "2026-12-09T17:00:38Z",
+            "published_ts": 1796835638,
+            "duration_seconds": 570,
+            "thumbnail": "https://i.ytimg.com/vi/XtNIAxKObgI/hqdefault.jpg",
+            "source": "UEFA Official",
+            "source_key": "uefa_official",
+            "priority": 1.6,
+            "logo": "logo/uefa_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=XtNIAxKObgI"
+        },
+        {
+            "video_id": "ID0SyREHFtY",
+            "title": "RAPHINHA: 21 GOLES en solo 15 PARTIDOS en LALIGA",
+            "published_at": "2026-12-08T17:00:04Z",
+            "published_ts": 1796749204,
+            "duration_seconds": 894,
+            "thumbnail": "https://i.ytimg.com/vi/ID0SyREHFtY/hqdefault.jpg",
+            "source": "LaLiga Official",
+            "source_key": "laliga_official",
+            "priority": 1.3,
+            "logo": "logo/laliga_official.png",
+            "tags": [
+                "goals"
+            ],
+            "type": "goals",
+            "matched_keywords": [
+                "goles"
+            ],
+            "link": "https://www.youtube.com/watch?v=ID0SyREHFtY"
+        },
+        {
+            "video_id": "WXh1UcG1vsY",
+            "title": "TODOS LOS GOLES de la JORNADA 15 | LALIGA EA SPORTS 2026/27",
+            "published_at": "2026-12-08T11:00:38Z",
+            "published_ts": 1796727638,
+            "duration_seconds": 848,
+            "thumbnail": "https://i.ytimg.com/vi/WXh1UcG1vsY/hqdefault.jpg",
+            "source": "LaLiga Official",
+            "source_key": "laliga_official",
+            "priority": 1.3,
+            "logo": "logo/laliga_official.png",
+            "tags": [
+                "goals"
+            ],
+            "type": "goals",
+            "matched_keywords": [
+                "goles",
+                "todos los goles"
+            ],
+            "link": "https://www.youtube.com/watch?v=WXh1UcG1vsY"
+        },
         {
             "video_id": "KhV0NBcX3jw",
             "title": "Barcelona vs Manchester City ⚔️ | Classic Highlights",
