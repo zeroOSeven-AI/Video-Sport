@@ -1,8 +1,168 @@
 {
-    "source": "beIN SPORTS Türkiye",
-    "priority": 1.1,
-    "updated_at": "2026-12-13T06:28:50.412297+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-12-13T23:52:22.192335+00:00",
     "videos": [
+        {
+            "video_id": "nbFpyigAoxY",
+            "title": "Newcomers' Showdown Settled! | SC PADERBORN - SV ELVERSBERG | Highlights | Matchday 13 – Bundesliga",
+            "published_at": "2026-12-13T23:00:34Z",
+            "published_ts": 1797202834,
+            "duration_seconds": 189,
+            "thumbnail": "https://i.ytimg.com/vi/nbFpyigAoxY/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=nbFpyigAoxY"
+        },
+        {
+            "video_id": "HD28xBK8mGs",
+            "title": "Two Goals In TWO MINUTES | HAMBURGER SV - SCHALKE 04 | Highlights | Matchday 13 – Bundesliga 2026/27",
+            "published_at": "2026-12-13T23:00:28Z",
+            "published_ts": 1797202828,
+            "duration_seconds": 242,
+            "thumbnail": "https://i.ytimg.com/vi/HD28xBK8mGs/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=HD28xBK8mGs"
+        },
+        {
+            "video_id": "DdXBz6ev0Jo",
+            "title": "Newcomers' Showdown Settled! | SC PADERBORN - SV ELVERSBERG | Highlights | Matchday 13 – Bundesliga",
+            "published_at": "2026-12-13T23:00:19Z",
+            "published_ts": 1797202819,
+            "duration_seconds": 191,
+            "thumbnail": "https://i.ytimg.com/vi/DdXBz6ev0Jo/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=DdXBz6ev0Jo"
+        },
+        {
+            "video_id": "jgGjM1gYg5I",
+            "title": "Moore Scores TWICE! | 1. FC KÖLN - RB LEIPZIG | Highlights | Matchday 13 – Bundesliga 2026/27",
+            "published_at": "2026-12-13T23:00:18Z",
+            "published_ts": 1797202818,
+            "duration_seconds": 182,
+            "thumbnail": "https://i.ytimg.com/vi/jgGjM1gYg5I/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=jgGjM1gYg5I"
+        },
+        {
+            "video_id": "EsIPLYDUkKg",
+            "title": "ALL HIGHLIGHTS | BUNDESLIGA | MATCHDAY 13",
+            "published_at": "2026-12-13T23:00:16Z",
+            "published_ts": 1797202816,
+            "duration_seconds": 1982,
+            "thumbnail": "https://i.ytimg.com/vi/EsIPLYDUkKg/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=EsIPLYDUkKg"
+        },
+        {
+            "video_id": "Udhc-UZuxr0",
+            "title": "Frankfurt Fights Back! | BORUSSIA M'GLADBACH - EINTRACHT FRANKFURT | Highlights | MD 13 – Bundesliga",
+            "published_at": "2026-12-13T23:00:09Z",
+            "published_ts": 1797202809,
+            "duration_seconds": 242,
+            "thumbnail": "https://i.ytimg.com/vi/Udhc-UZuxr0/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=Udhc-UZuxr0"
+        },
+        {
+            "video_id": "0byKlahtybw",
+            "title": "Hoffenheim Ends Bayern's Unbeaten Run! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 – Bundesliga",
+            "published_at": "2026-12-13T23:00:08Z",
+            "published_ts": 1797202808,
+            "duration_seconds": 247,
+            "thumbnail": "https://i.ytimg.com/vi/0byKlahtybw/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=0byKlahtybw"
+        },
+        {
+            "video_id": "EvCqlYwclRk",
+            "title": "Set-piece Madness! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 – Bundesliga",
+            "published_at": "2026-12-13T23:00:06Z",
+            "published_ts": 1797202806,
+            "duration_seconds": 241,
+            "thumbnail": "https://i.ytimg.com/vi/EvCqlYwclRk/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=EvCqlYwclRk"
+        },
         {
             "video_id": "TgrlGJcqpt8",
             "title": "LAZIO-ROMA 0-1 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
