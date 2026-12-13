@@ -1,8 +1,28 @@
 {
-    "source": "Ligue 1 Official",
+    "source": "beIN SPORTS Türkiye",
     "priority": 1.1,
-    "updated_at": "2026-12-12T14:52:01.869716+00:00",
+    "updated_at": "2026-12-13T06:28:50.412297+00:00",
     "videos": [
+        {
+            "video_id": "TgrlGJcqpt8",
+            "title": "LAZIO-ROMA 0-1 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+            "published_at": "2026-12-11T14:00:34Z",
+            "published_ts": 1796997634,
+            "duration_seconds": 734,
+            "thumbnail": "https://i.ytimg.com/vi/TgrlGJcqpt8/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=TgrlGJcqpt8"
+        },
         {
             "video_id": "AUzZRVcHmsw",
             "title": "EVERY Champions League Goal From Matchday 6 | Highlights",
@@ -22,6 +42,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=AUzZRVcHmsw"
+        },
+        {
+            "video_id": "aJMehxrGoYk",
+            "title": "ALL ROUND 13 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
+            "published_at": "2026-12-10T15:00:31Z",
+            "published_ts": 1796914831,
+            "duration_seconds": 2018,
+            "thumbnail": "https://i.ytimg.com/vi/aJMehxrGoYk/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=aJMehxrGoYk"
         },
         {
             "video_id": "XtNIAxKObgI",
@@ -324,6 +364,46 @@
                 "every goal"
             ],
             "link": "https://www.youtube.com/watch?v=NQlZ2ADavLQ"
+        },
+        {
+            "video_id": "Pvf6pOPplDQ",
+            "title": "Erzurumspor - Kocaelispor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-12-06T13:53:35Z",
+            "published_ts": 1796565215,
+            "duration_seconds": 439,
+            "thumbnail": "https://i.ytimg.com/vi/Pvf6pOPplDQ/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=Pvf6pOPplDQ"
+        },
+        {
+            "video_id": "5TgNWIQvTg8",
+            "title": "LAZIO-ATALANTA 0-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+            "published_at": "2026-12-04T14:00:25Z",
+            "published_ts": 1796392825,
+            "duration_seconds": 771,
+            "thumbnail": "https://i.ytimg.com/vi/5TgNWIQvTg8/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=5TgNWIQvTg8"
         },
         {
             "video_id": "Tu3rj2xz2NY",
@@ -667,6 +747,46 @@
                 "every goal"
             ],
             "link": "https://www.youtube.com/watch?v=gha7xIkWFgo"
+        },
+        {
+            "video_id": "nNlajoFqY08",
+            "title": "Eyüpspor - Başakşehir - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-29T15:22:49Z",
+            "published_ts": 1795965769,
+            "duration_seconds": 464,
+            "thumbnail": "https://i.ytimg.com/vi/nNlajoFqY08/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=nNlajoFqY08"
+        },
+        {
+            "video_id": "J6mx-eT9hqY",
+            "title": "Çorum FK - Kocaelispor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-29T13:49:00Z",
+            "published_ts": 1795960140,
+            "duration_seconds": 449,
+            "thumbnail": "https://i.ytimg.com/vi/J6mx-eT9hqY/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=J6mx-eT9hqY"
         },
         {
             "video_id": "Hom-XERzguk",
@@ -1354,6 +1474,27 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=Rt-0VTbWzUo"
+        },
+        {
+            "video_id": "dg9Ez1WenDY",
+            "title": "Kayserispor - Sarıyer | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+            "published_at": "2026-11-21T15:51:49Z",
+            "published_ts": 1795276309,
+            "duration_seconds": 272,
+            "thumbnail": "https://i.ytimg.com/vi/dg9Ez1WenDY/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "maç özeti",
+                "mac ozeti"
+            ],
+            "link": "https://www.youtube.com/watch?v=dg9Ez1WenDY"
         },
         {
             "video_id": "CK058_bUGA4",
