@@ -1,7 +1,7 @@
 {
-    "source": "LaLiga Official",
+    "source": "Serie A Official",
     "priority": 1.3,
-    "updated_at": "2026-12-13T23:52:22.192335+00:00",
+    "updated_at": "2026-12-14T14:14:37.943142+00:00",
     "videos": [
         {
             "video_id": "nbFpyigAoxY",
@@ -546,6 +546,46 @@
             "link": "https://www.youtube.com/watch?v=Pvf6pOPplDQ"
         },
         {
+            "video_id": "EElUVvEds9k",
+            "title": "Amed SF - Alanyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-12-05T15:16:23Z",
+            "published_ts": 1796483783,
+            "duration_seconds": 455,
+            "thumbnail": "https://i.ytimg.com/vi/EElUVvEds9k/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=EElUVvEds9k"
+        },
+        {
+            "video_id": "ZZnY_snvE_A",
+            "title": "Galatasaray - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-12-04T19:16:43Z",
+            "published_ts": 1796411803,
+            "duration_seconds": 529,
+            "thumbnail": "https://i.ytimg.com/vi/ZZnY_snvE_A/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=ZZnY_snvE_A"
+        },
+        {
             "video_id": "5TgNWIQvTg8",
             "title": "LAZIO-ATALANTA 0-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
             "published_at": "2026-12-04T14:00:25Z",
@@ -666,6 +706,26 @@
                 "todos los goles"
             ],
             "link": "https://www.youtube.com/watch?v=AEYXlIDVyRw"
+        },
+        {
+            "video_id": "IXBeWPAqBGk",
+            "title": "Beşiktaş - Galatasaray - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-30T20:18:13Z",
+            "published_ts": 1796069893,
+            "duration_seconds": 492,
+            "thumbnail": "https://i.ytimg.com/vi/IXBeWPAqBGk/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=IXBeWPAqBGk"
         },
         {
             "video_id": "sK6wKmGCRLE",
@@ -947,6 +1007,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=J6mx-eT9hqY"
+        },
+        {
+            "video_id": "-7Pwur6Sd0c",
+            "title": "Gaziantep FK - Amed SF Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-28T18:15:21Z",
+            "published_ts": 1795889721,
+            "duration_seconds": 451,
+            "thumbnail": "https://i.ytimg.com/vi/-7Pwur6Sd0c/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=-7Pwur6Sd0c"
         },
         {
             "video_id": "Hom-XERzguk",
