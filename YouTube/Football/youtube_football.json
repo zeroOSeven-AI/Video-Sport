@@ -1,8 +1,28 @@
 {
     "source": "LaLiga Official",
     "priority": 1.3,
-    "updated_at": "2026-12-16T05:59:25.730985+00:00",
+    "updated_at": "2026-12-16T17:19:51.641302+00:00",
     "videos": [
+        {
+            "video_id": "ew4aSNF9tKE",
+            "title": "¡CUANDO UN EQUIPO MARCA 6 GOLES! 🔥 | Los PARTIDOS MÁS ÉPICOS de LALIGA",
+            "published_at": "2026-12-16T11:00:07Z",
+            "published_ts": 1797418807,
+            "duration_seconds": 1347,
+            "thumbnail": "https://i.ytimg.com/vi/ew4aSNF9tKE/hqdefault.jpg",
+            "source": "LaLiga Official",
+            "source_key": "laliga_official",
+            "priority": 1.3,
+            "logo": "logo/laliga_official.png",
+            "tags": [
+                "goals"
+            ],
+            "type": "goals",
+            "matched_keywords": [
+                "goles"
+            ],
+            "link": "https://www.youtube.com/watch?v=ew4aSNF9tKE"
+        },
         {
             "video_id": "wCAOEtFQjXM",
             "title": "TODOS LOS GOLES de la JORNADA 16 | LALIGA EA SPORTS 2026/27",
