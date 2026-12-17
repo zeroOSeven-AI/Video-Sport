@@ -1,8 +1,28 @@
 {
-    "source": "UEFA Conference League",
-    "priority": 1.2,
-    "updated_at": "2026-12-17T19:04:19.267003+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-12-17T23:41:09.074519+00:00",
     "videos": [
+        {
+            "video_id": "a6gkzAd_fOA",
+            "title": "EVERY Women's Champions League Goal From Matchday 6 | Highlights",
+            "published_at": "2026-12-17T18:00:16Z",
+            "published_ts": 1797530416,
+            "duration_seconds": 1078,
+            "thumbnail": "https://i.ytimg.com/vi/a6gkzAd_fOA/hqdefault.jpg",
+            "source": "UEFA Official",
+            "source_key": "uefa_official",
+            "priority": 1.6,
+            "logo": "logo/uefa_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=a6gkzAd_fOA"
+        },
         {
             "video_id": "ew4aSNF9tKE",
             "title": "¡CUANDO UN EQUIPO MARCA 6 GOLES! 🔥 | Los PARTIDOS MÁS ÉPICOS de LALIGA",
