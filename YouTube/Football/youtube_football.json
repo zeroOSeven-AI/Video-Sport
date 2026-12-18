@@ -1,8 +1,28 @@
 {
-    "source": "SuperSport HNL",
-    "priority": 1.0,
-    "updated_at": "2026-12-18T18:59:08.706660+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-12-18T23:45:02.459291+00:00",
     "videos": [
+        {
+            "video_id": "df8djUaO9As",
+            "title": "BEST Goals Conference League Goals Scored In Matchday 6 | Highlights",
+            "published_at": "2026-12-18T16:00:19Z",
+            "published_ts": 1797609619,
+            "duration_seconds": 488,
+            "thumbnail": "https://i.ytimg.com/vi/df8djUaO9As/hqdefault.jpg",
+            "source": "UEFA Official",
+            "source_key": "uefa_official",
+            "priority": 1.6,
+            "logo": "logo/uefa_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=df8djUaO9As"
+        },
         {
             "video_id": "a6gkzAd_fOA",
             "title": "EVERY Women's Champions League Goal From Matchday 6 | Highlights",
