@@ -1,7 +1,7 @@
 {
-    "source": "LaLiga Official",
-    "priority": 1.3,
-    "updated_at": "2026-12-18T05:29:17.769270+00:00",
+    "source": "SuperSport HNL",
+    "priority": 1.0,
+    "updated_at": "2026-12-18T12:52:42.986498+00:00",
     "videos": [
         {
             "video_id": "a6gkzAd_fOA",
@@ -326,6 +326,26 @@
             "link": "https://www.youtube.com/watch?v=aJMehxrGoYk"
         },
         {
+            "video_id": "CH1zk5P4Yio",
+            "title": "INTER NEVER GIVE UP 🤯 | FROSINONE-INTER CINEMATIC HIGHLIGHTS | Serie A 2026/27",
+            "published_at": "2026-12-10T08:00:24Z",
+            "published_ts": 1796889624,
+            "duration_seconds": 185,
+            "thumbnail": "https://i.ytimg.com/vi/CH1zk5P4Yio/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=CH1zk5P4Yio"
+        },
+        {
             "video_id": "XtNIAxKObgI",
             "title": "Liverpool vs Porto ⚔️ | Classic Highlights",
             "published_at": "2026-12-09T17:00:38Z",
@@ -344,6 +364,48 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=XtNIAxKObgI"
+        },
+        {
+            "video_id": "PqC5VRUCwZA",
+            "title": "JUVENTUS-UDINESE 4-0 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+            "published_at": "2026-12-09T15:00:15Z",
+            "published_ts": 1796828415,
+            "duration_seconds": 1208,
+            "thumbnail": "https://i.ytimg.com/vi/PqC5VRUCwZA/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights",
+                "extended highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=PqC5VRUCwZA"
+        },
+        {
+            "video_id": "1sccKc3msKo",
+            "title": "FROSINONE-INTER 4-4 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+            "published_at": "2026-12-09T12:00:18Z",
+            "published_ts": 1796817618,
+            "duration_seconds": 1247,
+            "thumbnail": "https://i.ytimg.com/vi/1sccKc3msKo/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights",
+                "extended highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=1sccKc3msKo"
         },
         {
             "video_id": "ID0SyREHFtY",
@@ -385,6 +447,26 @@
                 "todos los goles"
             ],
             "link": "https://www.youtube.com/watch?v=WXh1UcG1vsY"
+        },
+        {
+            "video_id": "nNI6V7pZblY",
+            "title": "Kasımpaşa - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-12-07T19:28:44Z",
+            "published_ts": 1796671724,
+            "duration_seconds": 422,
+            "thumbnail": "https://i.ytimg.com/vi/nNI6V7pZblY/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=nNI6V7pZblY"
         },
         {
             "video_id": "KhV0NBcX3jw",
