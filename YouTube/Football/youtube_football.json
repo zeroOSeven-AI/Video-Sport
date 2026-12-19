@@ -1,7 +1,7 @@
 {
-    "source": "Eredivisie",
-    "priority": 1.1,
-    "updated_at": "2026-12-19T12:16:52.549226+00:00",
+    "source": "SuperSport HNL",
+    "priority": 1.0,
+    "updated_at": "2026-12-19T17:13:12.922728+00:00",
     "videos": [
         {
             "video_id": "df8djUaO9As",
@@ -770,6 +770,27 @@
             "link": "https://www.youtube.com/watch?v=NQlZ2ADavLQ"
         },
         {
+            "video_id": "lKyKVKNwO4s",
+            "title": "Bursaspor - Boluspor  | 17. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+            "published_at": "2026-12-06T18:34:14Z",
+            "published_ts": 1796582054,
+            "duration_seconds": 392,
+            "thumbnail": "https://i.ytimg.com/vi/lKyKVKNwO4s/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "maç özeti",
+                "mac ozeti"
+            ],
+            "link": "https://www.youtube.com/watch?v=lKyKVKNwO4s"
+        },
+        {
             "video_id": "C0N1om-V5pI",
             "title": "Trabzonspor - Çorum FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
             "published_at": "2026-12-06T18:17:35Z",
@@ -1010,6 +1031,27 @@
                 "todos los goles"
             ],
             "link": "https://www.youtube.com/watch?v=AEYXlIDVyRw"
+        },
+        {
+            "video_id": "LX_HpCpca-8",
+            "title": "COMO-JUVENTUS 3-0 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+            "published_at": "2026-12-01T10:00:15Z",
+            "published_ts": 1796119215,
+            "duration_seconds": 1203,
+            "thumbnail": "https://i.ytimg.com/vi/LX_HpCpca-8/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights",
+                "extended highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=LX_HpCpca-8"
         },
         {
             "video_id": "IXBeWPAqBGk",
@@ -1271,6 +1313,26 @@
                 "every goal"
             ],
             "link": "https://www.youtube.com/watch?v=gha7xIkWFgo"
+        },
+        {
+            "video_id": "9ukKtDkau-Y",
+            "title": "Fenerbahçe - Erzurumspor FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-11-29T18:21:42Z",
+            "published_ts": 1795976502,
+            "duration_seconds": 468,
+            "thumbnail": "https://i.ytimg.com/vi/9ukKtDkau-Y/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=9ukKtDkau-Y"
         },
         {
             "video_id": "nNlajoFqY08",
@@ -4561,6 +4623,26 @@
                 "goles"
             ],
             "link": "https://www.youtube.com/watch?v=LGxFZfSsn34"
+        },
+        {
+            "video_id": "c7ltrPnrBUU",
+            "title": "Last Minute Drama Stuns Liverpool | Bournemouth v Liverpool | Classic Premier League Highlights",
+            "published_at": "2026-01-23T14:01:44Z",
+            "published_ts": 1769176904,
+            "duration_seconds": 1515,
+            "thumbnail": "https://i.ytimg.com/vi/c7ltrPnrBUU/hqdefault.jpg",
+            "source": "Premier League Official",
+            "source_key": "premier_league_official",
+            "priority": 1.5,
+            "logo": "logo/premier_league_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=c7ltrPnrBUU"
         },
         {
             "video_id": "vtDmgirnjwI",
