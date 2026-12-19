@@ -1,7 +1,7 @@
 {
-    "source": "LaLiga Official",
-    "priority": 1.3,
-    "updated_at": "2026-12-18T23:45:02.459291+00:00",
+    "source": "beIN SPORTS Türkiye",
+    "priority": 1.1,
+    "updated_at": "2026-12-19T05:19:38.584059+00:00",
     "videos": [
         {
             "video_id": "df8djUaO9As",
@@ -284,6 +284,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=EvCqlYwclRk"
+        },
+        {
+            "video_id": "J7KT6jqYAMA",
+            "title": "Eyüpspor - Galatasaray - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-12-12T18:29:09Z",
+            "published_ts": 1797100149,
+            "duration_seconds": 437,
+            "thumbnail": "https://i.ytimg.com/vi/J7KT6jqYAMA/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=J7KT6jqYAMA"
         },
         {
             "video_id": "TgrlGJcqpt8",
@@ -728,6 +748,26 @@
                 "every goal"
             ],
             "link": "https://www.youtube.com/watch?v=NQlZ2ADavLQ"
+        },
+        {
+            "video_id": "jYkWEB5J5to",
+            "title": "Gençlerbirliği - Eyüpspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-12-06T15:51:59Z",
+            "published_ts": 1796572319,
+            "duration_seconds": 404,
+            "thumbnail": "https://i.ytimg.com/vi/jYkWEB5J5to/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=jYkWEB5J5to"
         },
         {
             "video_id": "Pvf6pOPplDQ",
