@@ -1,7 +1,7 @@
 {
-    "source": "beIN SPORTS Türkiye",
+    "source": "Eredivisie",
     "priority": 1.1,
-    "updated_at": "2026-12-19T05:19:38.584059+00:00",
+    "updated_at": "2026-12-19T12:16:52.549226+00:00",
     "videos": [
         {
             "video_id": "df8djUaO9As",
@@ -42,6 +42,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=a6gkzAd_fOA"
+        },
+        {
+            "video_id": "zle055n1RfU",
+            "title": "ALL ROUND 14 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
+            "published_at": "2026-12-17T08:00:32Z",
+            "published_ts": 1797494432,
+            "duration_seconds": 1907,
+            "thumbnail": "https://i.ytimg.com/vi/zle055n1RfU/hqdefault.jpg",
+            "source": "Serie A Official",
+            "source_key": "serie_a_official",
+            "priority": 1.3,
+            "logo": "logo/serie_a_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=zle055n1RfU"
         },
         {
             "video_id": "ew4aSNF9tKE",
@@ -750,6 +770,26 @@
             "link": "https://www.youtube.com/watch?v=NQlZ2ADavLQ"
         },
         {
+            "video_id": "C0N1om-V5pI",
+            "title": "Trabzonspor - Çorum FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-12-06T18:17:35Z",
+            "published_ts": 1796581055,
+            "duration_seconds": 486,
+            "thumbnail": "https://i.ytimg.com/vi/C0N1om-V5pI/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=C0N1om-V5pI"
+        },
+        {
             "video_id": "jYkWEB5J5to",
             "title": "Gençlerbirliği - Eyüpspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
             "published_at": "2026-12-06T15:51:59Z",
@@ -788,6 +828,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=Pvf6pOPplDQ"
+        },
+        {
+            "video_id": "nlL_O7eHbew",
+            "title": "Başakşehir - Fenerbahçe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-12-05T18:27:53Z",
+            "published_ts": 1796495273,
+            "duration_seconds": 687,
+            "thumbnail": "https://i.ytimg.com/vi/nlL_O7eHbew/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=nlL_O7eHbew"
         },
         {
             "video_id": "EElUVvEds9k",
