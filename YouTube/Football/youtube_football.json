@@ -1,7 +1,7 @@
 {
-    "source": "SuperSport HNL",
-    "priority": 1.0,
-    "updated_at": "2026-12-20T08:15:55.421411+00:00",
+    "source": "beIN SPORTS Türkiye",
+    "priority": 1.1,
+    "updated_at": "2026-12-20T14:40:00.625422+00:00",
     "videos": [
         {
             "video_id": "RqGNf4zBkXY",
@@ -163,6 +163,26 @@
                 "todos los goles"
             ],
             "link": "https://www.youtube.com/watch?v=wCAOEtFQjXM"
+        },
+        {
+            "video_id": "D9MQGFe8syA",
+            "title": "Gaziantep FK - Beşiktaş - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-12-14T19:20:40Z",
+            "published_ts": 1797276040,
+            "duration_seconds": 437,
+            "thumbnail": "https://i.ytimg.com/vi/D9MQGFe8syA/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=D9MQGFe8syA"
         },
         {
             "video_id": "TFIhX9GYG6k",
@@ -869,6 +889,26 @@
                 "highlights"
             ],
             "link": "https://www.youtube.com/watch?v=jYkWEB5J5to"
+        },
+        {
+            "video_id": "njXjJp68iqY",
+            "title": "Beşiktaş - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+            "published_at": "2026-12-06T15:36:22Z",
+            "published_ts": 1796571382,
+            "duration_seconds": 747,
+            "thumbnail": "https://i.ytimg.com/vi/njXjJp68iqY/hqdefault.jpg",
+            "source": "beIN SPORTS Türkiye",
+            "source_key": "bein_sports_t_rkiye",
+            "priority": 1.1,
+            "logo": "logo/bein_sports_t_rkiye.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=njXjJp68iqY"
         },
         {
             "video_id": "Pvf6pOPplDQ",

@@ -1,9 +1,9 @@
 {
   "date": "2026-12-20",
-  "total_used": 8,
+  "total_used": 16,
   "fallback_used": 2,
   "domain_used": {
-    "Football": 6,
+    "Football": 14,
     "F1": 2,
     "MotoGP": 0
   },
@@ -13,14 +13,16 @@
     "MotoGP": 0
   },
   "last_query": {
-    "football:Eredivisie:7965836:UCbw_H0qCrwYFKMXrUMxpy0g": "2026-12-20T00:15:52.121160-08:00",
-    "football:Süper Lig:7981067:UCPe9vNjHF1kEExT5kHwc7aw": "2026-12-20T00:15:52.505334-08:00",
-    "football:Premier League:7970666:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-12-20T00:15:53.033920-08:00",
-    "football:LaLiga:7976522:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-12-20T00:15:53.453556-08:00",
-    "football:Serie A:7963626:UCBJeMCIeLQos7wacox4hmLQ": "2026-12-20T00:15:53.998202-08:00",
-    "football:HNL:7962998:UCdZuGHA8fV0oKQRCE4AYV0A": "2026-12-20T00:15:54.424757-08:00",
+    "football:Eredivisie:7965836:UCbw_H0qCrwYFKMXrUMxpy0g": "2026-12-20T06:39:59.687959-08:00",
+    "football:Süper Lig:7981067:UCPe9vNjHF1kEExT5kHwc7aw": "2026-12-20T06:40:00.120190-08:00",
+    "football:Premier League:7970666:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-12-20T06:39:57.484501-08:00",
+    "football:LaLiga:7976522:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-12-20T06:39:56.680100-08:00",
+    "football:Serie A:7963626:UCBJeMCIeLQos7wacox4hmLQ": "2026-12-20T06:39:58.294963-08:00",
+    "football:HNL:7962998:UCdZuGHA8fV0oKQRCE4AYV0A": "2026-12-20T06:39:58.720949-08:00",
     "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-20T00:15:55.426042-08:00",
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-20T00:15:55.806518-08:00"
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-20T00:15:55.806518-08:00",
+    "football:Liga Portugal:7977708:UCnr9M2KCziVCcQHNrHj-qiw": "2026-12-20T06:39:57.215448-08:00",
+    "football:Bundesliga:7977454:UC6UL29enLNe4mqwTfAyeNuw": "2026-12-20T06:39:57.875147-08:00"
   },
   "last_fallback": {
     "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-20T00:15:55.426042-08:00",
