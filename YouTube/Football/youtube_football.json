@@ -1,8 +1,28 @@
 {
-    "source": "Eredivisie",
-    "priority": 1.1,
-    "updated_at": "2026-12-19T21:23:46.630946+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-12-20T01:01:46.222224+00:00",
     "videos": [
+        {
+            "video_id": "RqGNf4zBkXY",
+            "title": "Best Conference League Saves From Matchday 6 | Highlights",
+            "published_at": "2026-12-19T12:00:25Z",
+            "published_ts": 1797681625,
+            "duration_seconds": 516,
+            "thumbnail": "https://i.ytimg.com/vi/RqGNf4zBkXY/hqdefault.jpg",
+            "source": "UEFA Official",
+            "source_key": "uefa_official",
+            "priority": 1.6,
+            "logo": "logo/uefa_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=RqGNf4zBkXY"
+        },
         {
             "video_id": "df8djUaO9As",
             "title": "BEST Goals Conference League Goals Scored In Matchday 6 | Highlights",
