@@ -1,8 +1,208 @@
 {
-    "source": "Eredivisie",
-    "priority": 1.1,
-    "updated_at": "2026-12-20T20:09:43.972560+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-12-20T23:38:35.260199+00:00",
     "videos": [
+        {
+            "video_id": "qR4RD_9RRCs",
+            "title": "No Christmas Gifts From Hoffenheim! | UNION BERLIN - HOFFENHEIM | Highlights | MD 14 – Bundesliga",
+            "published_at": "2026-12-20T23:00:40Z",
+            "published_ts": 1797807640,
+            "duration_seconds": 242,
+            "thumbnail": "https://i.ytimg.com/vi/qR4RD_9RRCs/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=qR4RD_9RRCs"
+        },
+        {
+            "video_id": "a3NmDsi1Lv0",
+            "title": "Back To Their Old Selves! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga",
+            "published_at": "2026-12-20T23:00:37Z",
+            "published_ts": 1797807637,
+            "duration_seconds": 251,
+            "thumbnail": "https://i.ytimg.com/vi/a3NmDsi1Lv0/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=a3NmDsi1Lv0"
+        },
+        {
+            "video_id": "go06uDxu0Bk",
+            "title": "Leverkusen top at Christmas! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | Bundesliga",
+            "published_at": "2026-12-20T23:00:20Z",
+            "published_ts": 1797807620,
+            "duration_seconds": 239,
+            "thumbnail": "https://i.ytimg.com/vi/go06uDxu0Bk/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=go06uDxu0Bk"
+        },
+        {
+            "video_id": "BEtKOwpf41s",
+            "title": "SCHALKE FINALLY SCORES AT HOME! | SCHALKE 04 - BORUSSIA M'GLADBACH | Highlights | MD 14 – Bundesliga",
+            "published_at": "2026-12-20T23:00:13Z",
+            "published_ts": 1797807613,
+            "duration_seconds": 241,
+            "thumbnail": "https://i.ytimg.com/vi/BEtKOwpf41s/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=BEtKOwpf41s"
+        },
+        {
+            "video_id": "meaj6KWearc",
+            "title": "ALL HIGHLIGHTS | BUNDESLIGA | MATCHDAY 14",
+            "published_at": "2026-12-20T23:00:13Z",
+            "published_ts": 1797807613,
+            "duration_seconds": 2034,
+            "thumbnail": "https://i.ytimg.com/vi/meaj6KWearc/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=meaj6KWearc"
+        },
+        {
+            "video_id": "OA_c_rJB9ls",
+            "title": "LAST MINUTE-Decision in Derby! | SC FREIBURG - VFB STUTTGART | Highlights | Matchday 14 – Bundesliga",
+            "published_at": "2026-12-20T23:00:05Z",
+            "published_ts": 1797807605,
+            "duration_seconds": 241,
+            "thumbnail": "https://i.ytimg.com/vi/OA_c_rJB9ls/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=OA_c_rJB9ls"
+        },
+        {
+            "video_id": "LHSg2egUcxo",
+            "title": "Instant Reply! | SV ELVERSBERG - HAMBURGER SV | Highlights | Matchday 14 – Bundesliga 2026/27",
+            "published_at": "2026-12-20T23:00:04Z",
+            "published_ts": 1797807604,
+            "duration_seconds": 182,
+            "thumbnail": "https://i.ytimg.com/vi/LHSg2egUcxo/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=LHSg2egUcxo"
+        },
+        {
+            "video_id": "dt2uCqqHFO0",
+            "title": "Stunning Comeback! | MAINZ 05 - 1. FC KÖLN | Highlights | Matchday 14 – Bundesliga 2026/27",
+            "published_at": "2026-12-20T23:00:03Z",
+            "published_ts": 1797807603,
+            "duration_seconds": 181,
+            "thumbnail": "https://i.ytimg.com/vi/dt2uCqqHFO0/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=dt2uCqqHFO0"
+        },
+        {
+            "video_id": "4WsdtOVA_Ac",
+            "title": "Nkunku double sinks Dortmund! | RB LEIPZIG - BORUSSIA DORTMUND | Highlights | MD 14 – Bundesliga",
+            "published_at": "2026-12-20T23:00:02Z",
+            "published_ts": 1797807602,
+            "duration_seconds": 242,
+            "thumbnail": "https://i.ytimg.com/vi/4WsdtOVA_Ac/hqdefault.jpg",
+            "source": "Bundesliga Official",
+            "source_key": "bundesliga_official",
+            "priority": 1.3,
+            "logo": "logo/bundesliga_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=4WsdtOVA_Ac"
+        },
+        {
+            "video_id": "QxFm3IAXOl0",
+            "title": "ALL The Weekend's Goals From Matchweek 16 | 2026/27 Premier League Highlights",
+            "published_at": "2026-12-20T22:00:34Z",
+            "published_ts": 1797804034,
+            "duration_seconds": 329,
+            "thumbnail": "https://i.ytimg.com/vi/QxFm3IAXOl0/hqdefault.jpg",
+            "source": "Premier League Official",
+            "source_key": "premier_league_official",
+            "priority": 1.5,
+            "logo": "logo/premier_league_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights"
+            ],
+            "link": "https://www.youtube.com/watch?v=QxFm3IAXOl0"
+        },
         {
             "video_id": "RqGNf4zBkXY",
             "title": "Best Conference League Saves From Matchday 6 | Highlights",
