@@ -1,43 +1,31 @@
 {
-  "date": "2026-12-20",
-  "total_used": 40,
-  "fallback_used": 21,
+  "date": "2026-12-21",
+  "total_used": 8,
+  "fallback_used": 4,
   "domain_used": {
-    "Football": 27,
-    "F1": 8,
-    "MotoGP": 5
+    "Football": 4,
+    "F1": 2,
+    "MotoGP": 2
   },
   "domain_fallback_used": {
-    "Football": 8,
-    "F1": 8,
-    "MotoGP": 5
+    "Football": 0,
+    "F1": 2,
+    "MotoGP": 2
   },
   "last_query": {
-    "football:Eredivisie:7965836:UCbw_H0qCrwYFKMXrUMxpy0g": "2026-12-20T12:09:42.909351-08:00",
-    "football:Süper Lig:7981067:UCPe9vNjHF1kEExT5kHwc7aw": "2026-12-20T06:40:00.120190-08:00",
-    "football:Premier League:7970666:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-12-20T06:39:57.484501-08:00",
-    "football:LaLiga:7976522:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-12-20T12:09:41.837008-08:00",
-    "football:Serie A:7963626:UCBJeMCIeLQos7wacox4hmLQ": "2026-12-20T12:09:42.237168-08:00",
-    "football:HNL:7962998:UCdZuGHA8fV0oKQRCE4AYV0A": "2026-12-20T06:39:58.720949-08:00",
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-20T21:46:44.124377-08:00",
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-20T21:46:44.443625-08:00",
-    "football:Liga Portugal:7977708:UCnr9M2KCziVCcQHNrHj-qiw": "2026-12-20T12:09:40.762117-08:00",
-    "football:Bundesliga:7977454:UC6UL29enLNe4mqwTfAyeNuw": "2026-12-20T12:09:40.993411-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-20T21:46:44.882652-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-20T21:46:45.205391-08:00",
-    "football:fallback:UCyGa1YEx9ST66rYrJTGIKOw": "2026-12-20T21:46:45.632960-08:00",
-    "football:fallback:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-12-20T21:46:45.946296-08:00",
-    "football:fallback:UC6UL29enLNe4mqwTfAyeNuw": "2026-12-20T21:46:46.315972-08:00",
-    "football:fallback:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-12-20T21:46:46.928137-08:00"
+    "football:Süper Lig:7981067:UCPe9vNjHF1kEExT5kHwc7aw": "2026-12-21T07:32:21.886252-08:00",
+    "football:Premier League:7970666:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-12-21T07:32:22.665288-08:00",
+    "football:LaLiga:7976522:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-12-21T07:32:23.289975-08:00",
+    "football:Liga Portugal:7977708:UCnr9M2KCziVCcQHNrHj-qiw": "2026-12-21T07:32:23.910391-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-21T07:32:24.270942-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-21T07:32:24.696840-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-21T07:32:25.088503-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-21T07:32:25.515149-08:00"
   },
   "last_fallback": {
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-20T21:46:44.124377-08:00",
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-20T21:46:44.443625-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-20T21:46:44.882652-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-20T21:46:45.205391-08:00",
-    "football:fallback:UCyGa1YEx9ST66rYrJTGIKOw": "2026-12-20T21:46:45.632960-08:00",
-    "football:fallback:UCG5qGWdu8nIRZqJ_GgDwQ-w": "2026-12-20T21:46:45.946296-08:00",
-    "football:fallback:UC6UL29enLNe4mqwTfAyeNuw": "2026-12-20T21:46:46.315972-08:00",
-    "football:fallback:UCTv-XvfzLX3i4IGWAm4sbmA": "2026-12-20T21:46:46.928137-08:00"
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-21T07:32:24.270942-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-21T07:32:24.696840-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-21T07:32:25.088503-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-21T07:32:25.515149-08:00"
   }
 }
