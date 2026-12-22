@@ -1,28 +1,28 @@
 {
   "date": "2026-12-22",
-  "total_used": 5,
-  "fallback_used": 4,
+  "total_used": 10,
+  "fallback_used": 8,
   "domain_used": {
-    "Football": 1,
-    "F1": 2,
-    "MotoGP": 2
+    "Football": 2,
+    "F1": 4,
+    "MotoGP": 4
   },
   "domain_fallback_used": {
     "Football": 0,
-    "F1": 2,
-    "MotoGP": 2
+    "F1": 4,
+    "MotoGP": 4
   },
   "last_query": {
-    "football:Liga Portugal:7977708:UCnr9M2KCziVCcQHNrHj-qiw": "2026-12-22T07:56:50.754022-08:00",
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-22T07:56:51.148029-08:00",
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-22T07:56:51.558783-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-22T07:56:51.928677-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-22T07:56:52.391825-08:00"
+    "football:Liga Portugal:7977708:UCnr9M2KCziVCcQHNrHj-qiw": "2026-12-22T13:31:25.400457-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-22T13:31:25.840212-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-22T13:31:26.384437-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-22T13:31:26.773092-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-22T13:31:27.192896-08:00"
   },
   "last_fallback": {
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-22T07:56:51.148029-08:00",
-    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-22T07:56:51.558783-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-22T07:56:51.928677-08:00",
-    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-22T07:56:52.391825-08:00"
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:race-highlights": "2026-12-22T13:31:25.840212-08:00",
+    "f1:fallback:UCB_qr75-ydFVKSF9Dmo6izg:qualifying-highlights": "2026-12-22T13:31:26.384437-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:race-highlights": "2026-12-22T13:31:26.773092-08:00",
+    "motogp:fallback:UC8pYaQzbBBXg9GIOHRvTmDQ:sprint-highlights": "2026-12-22T13:31:27.192896-08:00"
   }
 }
