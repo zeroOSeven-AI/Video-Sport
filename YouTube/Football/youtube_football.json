@@ -1,8 +1,29 @@
 {
-    "source": "Liga Portugal",
-    "priority": 1.1,
-    "updated_at": "2026-12-22T21:31:25.834899+00:00",
+    "source": "LaLiga Official",
+    "priority": 1.3,
+    "updated_at": "2026-12-23T02:26:59.994770+00:00",
     "videos": [
+        {
+            "video_id": "wlUWVkHApts",
+            "title": "TODOS LOS GOLES de la JORNADA 17 | LALIGA EA SPORTS 2026/27",
+            "published_at": "2026-12-22T11:00:31Z",
+            "published_ts": 1797937231,
+            "duration_seconds": 570,
+            "thumbnail": "https://i.ytimg.com/vi/wlUWVkHApts/hqdefault.jpg",
+            "source": "LaLiga Official",
+            "source_key": "laliga_official",
+            "priority": 1.3,
+            "logo": "logo/laliga_official.png",
+            "tags": [
+                "goals"
+            ],
+            "type": "goals",
+            "matched_keywords": [
+                "goles",
+                "todos los goles"
+            ],
+            "link": "https://www.youtube.com/watch?v=wlUWVkHApts"
+        },
         {
             "video_id": "qR4RD_9RRCs",
             "title": "No Christmas Gifts From Hoffenheim! | UNION BERLIN - HOFFENHEIM | Highlights | MD 14 – Bundesliga",
