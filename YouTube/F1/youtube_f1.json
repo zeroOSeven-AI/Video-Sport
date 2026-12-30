@@ -1,8 +1,29 @@
 {
     "source": "Formula 1",
     "priority": 3,
-    "updated_at": "2026-12-30T11:56:35.647585+00:00",
+    "updated_at": "2026-12-30T19:37:53.222379+00:00",
     "videos": [
+        {
+            "video_id": "GezVhhDOAfI",
+            "title": "ALL Race Highlights From The 2026 F2 Season!",
+            "published_at": "2026-12-30T15:00:07Z",
+            "published_ts": 1798642807,
+            "duration_seconds": 15163,
+            "thumbnail": "https://i.ytimg.com/vi/GezVhhDOAfI/hqdefault.jpg",
+            "source": "Formula 1",
+            "source_key": "formula_1",
+            "priority": 3,
+            "logo": "logo/formula_1.png",
+            "tags": [
+                "race"
+            ],
+            "type": "race",
+            "matched_keywords": [
+                "race highlights",
+                "race"
+            ],
+            "link": "https://www.youtube.com/watch?v=GezVhhDOAfI"
+        },
         {
             "video_id": "LRkncdPXkcw",
             "title": "Drivers React After The Race | 2026 Abu Dhabi Grand Prix",
