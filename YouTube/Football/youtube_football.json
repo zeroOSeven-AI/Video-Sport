@@ -1,7 +1,7 @@
 {
     "source": "LaLiga Official",
     "priority": 1.3,
-    "updated_at": "2026-12-31T17:57:32.003002+00:00",
+    "updated_at": "2026-12-31T23:41:47.773883+00:00",
     "videos": [
         {
             "video_id": "Czmqy_hln3M",
@@ -44,6 +44,27 @@
                 "todos los goles"
             ],
             "link": "https://www.youtube.com/watch?v=xiMAfzXrS5k"
+        },
+        {
+            "video_id": "xmng8GaFGNU",
+            "title": "TODOS los GOLES del FC BARCELONA en 2026 en LALIGA",
+            "published_at": "2026-12-29T17:00:09Z",
+            "published_ts": 1798563609,
+            "duration_seconds": 2062,
+            "thumbnail": "https://i.ytimg.com/vi/xmng8GaFGNU/hqdefault.jpg",
+            "source": "LaLiga Official",
+            "source_key": "laliga_official",
+            "priority": 1.3,
+            "logo": "logo/laliga_official.png",
+            "tags": [
+                "goals"
+            ],
+            "type": "goals",
+            "matched_keywords": [
+                "goles",
+                "todos los goles"
+            ],
+            "link": "https://www.youtube.com/watch?v=xmng8GaFGNU"
         },
         {
             "video_id": "q2NAxZXM52w",
