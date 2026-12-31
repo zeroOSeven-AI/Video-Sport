@@ -1,8 +1,29 @@
 {
     "source": "LaLiga Official",
     "priority": 1.3,
-    "updated_at": "2026-12-31T01:07:08.083918+00:00",
+    "updated_at": "2026-12-31T09:31:24.420241+00:00",
     "videos": [
+        {
+            "video_id": "Czmqy_hln3M",
+            "title": "EVERY Goal from Matchweek 18 | 2026/27 Premier League Highlights",
+            "published_at": "2026-12-31T01:17:30Z",
+            "published_ts": 1798679850,
+            "duration_seconds": 280,
+            "thumbnail": "https://i.ytimg.com/vi/Czmqy_hln3M/hqdefault.jpg",
+            "source": "Premier League Official",
+            "source_key": "premier_league_official",
+            "priority": 1.5,
+            "logo": "logo/premier_league_official.png",
+            "tags": [
+                "highlights"
+            ],
+            "type": "highlights",
+            "matched_keywords": [
+                "highlights",
+                "every goal"
+            ],
+            "link": "https://www.youtube.com/watch?v=Czmqy_hln3M"
+        },
         {
             "video_id": "xiMAfzXrS5k",
             "title": "TODOS los GOLES del REAL MADRID en 2026 en LALIGA",
